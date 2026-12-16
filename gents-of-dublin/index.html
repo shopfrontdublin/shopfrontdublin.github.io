@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gents of Dublin demo site</title><meta name="claude:search" content="A one-page demo website for a neighbourhood barber shop in Phibsborough, Dublin. Visitors see services and prices, opening hours with today highlighted, and the location. Bold poster design: a full-width oxblood colour field with huge uppercase type and giant scissors, then a typographic price board."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet"><style>:root{color-scheme:light;--bg:#ffffff;--bg2:#f4f1ee;--ink:#161414;--mute:#5f5955;--acc:#8e1b1b;--acc2:#5e1010;--line:#e2dcd6;--disc:#f1e8e3;--bink:#ffffff;--hf:Oswald,Impact,sans-serif;--hw:600}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hf);font-weight:var(--hw);line-height:1.05;margin:0}h2{font-size:clamp(34px,5vw,52px)}a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--acc)}
+.btn.fill{background:var(--acc);color:var(--bink)}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:700;padding:8px 14px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--mute)}.dot.on{background:#2fb862;box-shadow:0 0 0 4px rgba(47,184,98,.2)}
+.stats{display:flex;gap:28px;flex-wrap:wrap}.stats div{font-size:14px;color:var(--mute)}.stats strong{display:block;font-family:var(--hf);font-weight:var(--hw);font-size:36px;color:var(--ink);line-height:1}
+.it{display:grid;grid-template-columns:auto minmax(12px,1fr) auto;align-items:baseline;gap:6px 10px;padding:14px 0}
+.it .ld{border-bottom:2px dotted var(--line);transform:translateY(-5px)}.it .p{font-family:var(--hf);font-weight:var(--hw);color:var(--acc);font-size:22px}
+.it h3{font-size:22px}.it small{grid-column:1/-1;color:var(--mute);font-size:15px}
+.tag{font:700 12px Manrope,sans-serif;background:var(--acc);color:var(--bink);padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;position:relative;top:-3px;white-space:nowrap}
+.note{color:var(--mute);font-size:13px;margin-top:18px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}.logo{font-family:var(--hf);font-weight:var(--hw);font-size:24px;text-decoration:none}
+nav .links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}nav .links a{text-decoration:none;color:var(--mute);font-weight:600;padding:10px 0}
+@media(max-width:560px){nav .links{display:none}nav .btn{margin-left:auto}}
+.days{display:grid;gap:6px}.day{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:12px;font-weight:600}.day span:last-child{color:var(--mute)}
+.day.today{background:var(--acc);color:var(--bink)}.day.today span:last-child{color:var(--bink)}
+.strip{grid-template-columns:repeat(7,minmax(0,1fr))}.strip .day{display:grid;gap:4px;text-align:center;padding:14px 6px;background:var(--bg2);font-size:14px}
+
+.strip .day.today{background:var(--acc);color:var(--bink)}.strip .day.today span:last-child{color:var(--bink)}
+@media(max-width:700px){.strip{grid-template-columns:minmax(0,1fr)}.strip .day{display:flex;text-align:left;font-size:16px}}
+.bigtoday{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(30px,4.5vw,52px);line-height:1.05;margin:12px 0 8px}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px)}.card h3{font-size:30px;margin-bottom:8px}.card p{margin:0 0 18px;color:var(--mute)}
+.perks{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}.perks li{padding-left:28px;position:relative}
+.perks li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:4px;background:var(--acc)}
+.row{display:flex;gap:12px;flex-wrap:wrap}@media(max-width:820px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+svg{display:block;max-width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero{background:var(--acc);color:#fff;position:relative;overflow:hidden;padding-block:clamp(48px,8vw,120px)}
+.hero .wrap{position:relative;z-index:1}.hero .huge{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(60px,13vw,184px);line-height:.88;text-transform:uppercase;margin:22px 0 0;max-width:9ch}
+.hero p{max-width:30em;font-size:18px;opacity:.92;margin:24px 0 28px}.hero .sc{position:absolute;right:-4vw;top:50%;width:min(46vw,540px);transform:translateY(-50%) rotate(-16deg)}
+.hero .btn{border-color:#fff;color:#fff}.hero .btn.fill{background:#fff;color:var(--acc)}.hero .status{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3)}
+.hero .stats{margin-top:32px}.hero .stats div,.hero .stats strong{color:#fff}
+@media(max-width:760px){.hero .sc{opacity:.18;right:-34vw;width:90vw}}
+.board .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 20px;padding:20px 0;border-bottom:3px solid var(--ink)}
+.board .row h3{font-size:clamp(26px,4.4vw,46px);text-transform:uppercase}.board .row .p{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(26px,4.4vw,46px);color:var(--acc)}
+.board small{color:var(--mute)}.board .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:12px;border-bottom:6px solid var(--acc);padding-bottom:16px}
+.hours .hw{display:grid;gap:24px}.visit{background:var(--bg2)}.close{background:var(--acc);color:#fff}.close .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,5vw,72px);align-items:start}
+.close h2{font-size:clamp(44px,8vw,96px);text-transform:uppercase}.close .bigtoday{color:#fff}.close p{color:#ffdcdc}
+.close .strip .day{background:rgba(255,255,255,.12);color:#fff}.close .strip .day span:last-child{color:#ffdcdc}.close .strip .day.today{background:#fff;color:var(--acc)}.close .strip .day.today span:last-child{color:var(--acc)}
+.close .addr{border-left:3px solid #fff;padding-left:24px}.close .addr h3{font-size:30px}.close .addr ul{padding-left:18px;margin:14px 0 22px}
+.close .btn{border-color:#fff;color:#fff}.close .btn.fill{background:#fff;color:var(--acc)}
+footer{background:var(--acc);color:#ffdcdc;border-top:1px solid rgba(255,255,255,.25)}footer a{color:#fff}
+@media(max-width:900px){.close .wrap{grid-template-columns:minmax(0,1fr)}.close .addr{border-left:0;padding-left:0;border-top:3px solid #fff;padding-top:24px}}</style></head><body><nav><div class="wrap"><a class="logo" href="#top">Gents of Dublin</a><div class="links"><a href="#menu">Services</a><a href="#hours">Hours</a><a href="#visit">Visit</a></div><a class="btn fill" href="tel:+353874013131">Call us</a></div></nav><header class="hero band" id="top"><div class="sc" aria-hidden="true"><svg viewBox="0 0 400 400" fill="none"><g stroke="#fff" stroke-width="18" stroke-linecap="round">
+<circle cx="110" cy="290" r="52"/><circle cx="290" cy="290" r="52"/></g>
+<path d="M140 250 L300 40 L318 52 L170 262Z" fill="#fff"/><path d="M260 250 L100 40 L82 52 L230 262Z" fill="#f1e8e3"/>
+<circle cx="200" cy="196" r="14" fill="var(--acc)" stroke="#fff" stroke-width="6"/></svg></div><div class="wrap"><span class="status"><span class="dot" id="dot"></span><span class="js-now">Walk-ins welcome</span></span><h1 class="huge">Gents of Dublin</h1><p>Sharp cuts, fresh trims and quick service from a team that knows Phibsborough. Walk in any weekday, kids welcome.</p><div class="cta"><a class="btn fill" href="tel:+353874013131">Call the shop</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Gents+of+Dublin+360+N+Circular+Rd+Phibsborough+Dublin+7+D07+W3C9">Get directions</a></div><div class="stats"><div><strong>4.7★</strong>on Google</div><div><strong>338</strong>Google reviews</div><div><strong>Walk-ins</strong>no booking needed</div></div></div></header><section class="band board" id="menu"><div class="wrap"><div class="head"><h2>Cuts &amp; prices</h2><p class="mute">Quick, friendly and done right, every time.</p></div><div class="row"><h3>Skin fade<span class="tag">Popular</span></h3><span class="p">€20</span><small>Blended from zero, clean line-up</small></div><div class="row"><h3>Classic cut</h3><span class="p">€18</span><small>Scissors and clippers, finished with style</small></div><div class="row"><h3>Buzz cut</h3><span class="p">€12</span><small>One grade all over</small></div><div class="row"><h3>Cut + beard<span class="tag">Popular</span></h3><span class="p">€25</span><small>Full cut with beard shape</small></div><div class="row"><h3>Beard trim</h3><span class="p">€10</span><small>Shape and line-up</small></div><div class="row"><h3>Kids cut</h3><span class="p">€14</span><small>Under 12s</small></div><p class="note">Sample prices for this demo. The shop sets the final price list.</p></div></section><section class="band close" id="hours"><div class="wrap"><div><h2>Come in</h2><div class="bigtoday js-today"></div><p>Open Monday to Saturday. Closed Sundays.</p><div class="days strip" id="days"></div></div><div class="addr" id="visit"><h3>Gents of Dublin</h3><p>360 N Circular Rd, Phibsborough, Dublin 7, D07 W3C9<br>Phone 087 401 3131</p><ul><li>Walk-ins welcome</li><li>Quick service, fair prices</li><li>Great with kids</li><li>Right on the North Circular Road</li></ul><div class="cta"><a class="btn fill" href="https://www.google.com/maps/search/?api=1&amp;query=Gents+of+Dublin+360+N+Circular+Rd+Phibsborough+Dublin+7+D07+W3C9">Open in Google Maps</a></div></div></div></section><footer><div class="wrap"><span>© Gents of Dublin, Phibsborough, Dublin 7</span><span>Demo site by Shopfront Dublin · <a href="mailto:shopfrontdublin@gmail.com">shopfrontdublin@gmail.com</a></span></div></footer><script>{
+const hrs=[null, [10, 19], [10, 19], [10, 19], [10, 19], [10, 19], [9, 17]];const N=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],S=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const f=h=>{const H=Math.floor(h),m=Math.round((h%1)*60);return ((H+11)%12+1)+(m?':'+String(m).padStart(2,'0'):'')+(H>=12?'pm':'am')};
+const now=new Date(),d=now.getDay(),t=now.getHours()+now.getMinutes()/60;
+const box=document.getElementById('days'),sh=box&&box.classList.contains('strip');
+if(box)box.innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="day${i===d?' today':''}"><span>${sh?S[i]:N[i]}${i===d&&!sh?' (today)':''}</span><span>${hrs[i]?f(hrs[i][0])+' – '+f(hrs[i][1]):'Closed'}</span></div>`).join('');
+const h=hrs[d],open=h&&t>=h[0]&&t<h[1];let nx='';for(let k=1;k<8;k++){const j=(d+k)%7;if(hrs[j]){nx=(k===1?'tomorrow':N[j])+' at '+f(hrs[j][0]);break}}
+const txt=open?'Open now till '+f(h[1]):(h&&t<h[0]?'Opens today at '+f(h[0]):'Opens '+nx);
+document.querySelectorAll('.js-today').forEach(e=>e.textContent=txt);
+if(open){const dt=document.getElementById('dot');if(dt)dt.classList.add('on');document.querySelectorAll('.js-now').forEach(e=>e.textContent=txt)}
+}</script></body></html>

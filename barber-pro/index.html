@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Barber Pro demo site</title><meta name="claude:search" content="A one-page demo website for a barber shop on Cabra Road, Dublin 7. Visitors see services and prices, opening hours with today highlighted, and the location. Sporty design: big type beside a clipper illustration on a blue circle, prices as ticket-shaped cards on a dark band, and a sticky call bar on phones."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet"><style>:root{color-scheme:light;--bg:#f5f5f2;--bg2:#e9eaf0;--ink:#121318;--mute:#55586a;--acc:#2557ff;--acc2:#1a3fc0;--line:#d8dae3;--disc:#e3e7f7;--bink:#ffffff;--hf:'Archivo Black',Impact,sans-serif;--hw:400}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hf);font-weight:var(--hw);line-height:1.05;margin:0}h2{font-size:clamp(34px,5vw,52px)}a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}.mute{color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--acc)}
+.btn.fill{background:var(--acc);color:var(--bink)}.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:700;padding:8px 14px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--mute)}.dot.on{background:#2fb862;box-shadow:0 0 0 4px rgba(47,184,98,.2)}
+.stats{display:flex;gap:28px;flex-wrap:wrap}.stats div{font-size:14px;color:var(--mute)}.stats strong{display:block;font-family:var(--hf);font-weight:var(--hw);font-size:36px;color:var(--ink);line-height:1}
+.it{display:grid;grid-template-columns:auto minmax(12px,1fr) auto;align-items:baseline;gap:6px 10px;padding:14px 0}
+.it .ld{border-bottom:2px dotted var(--line);transform:translateY(-5px)}.it .p{font-family:var(--hf);font-weight:var(--hw);color:var(--acc);font-size:22px}
+.it h3{font-size:22px}.it small{grid-column:1/-1;color:var(--mute);font-size:15px}
+.tag{font:700 12px Manrope,sans-serif;background:var(--acc);color:var(--bink);padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle;position:relative;top:-3px;white-space:nowrap}
+.note{color:var(--mute);font-size:13px;margin-top:18px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}.logo{font-family:var(--hf);font-weight:var(--hw);font-size:24px;text-decoration:none}
+nav .links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}nav .links a{text-decoration:none;color:var(--mute);font-weight:600;padding:10px 0}
+@media(max-width:560px){nav .links{display:none}nav .btn{margin-left:auto}}
+.days{display:grid;gap:6px}.day{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:12px;font-weight:600}.day span:last-child{color:var(--mute)}
+.day.today{background:var(--acc);color:var(--bink)}.day.today span:last-child{color:var(--bink)}
+.strip{grid-template-columns:repeat(7,minmax(0,1fr))}.strip .day{display:grid;gap:4px;text-align:center;padding:14px 6px;background:var(--bg2);font-size:14px}
+
+.strip .day.today{background:var(--acc);color:var(--bink)}.strip .day.today span:last-child{color:var(--bink)}
+@media(max-width:700px){.strip{grid-template-columns:minmax(0,1fr)}.strip .day{display:flex;text-align:left;font-size:16px}}
+.bigtoday{font-family:var(--hf);font-weight:var(--hw);font-size:clamp(30px,4.5vw,52px);line-height:1.05;margin:12px 0 8px}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px)}.card h3{font-size:30px;margin-bottom:8px}.card p{margin:0 0 18px;color:var(--mute)}
+.perks{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px}.perks li{padding-left:28px;position:relative}
+.perks li::before{content:"";position:absolute;left:0;top:.55em;width:14px;height:14px;border-radius:4px;background:var(--acc)}
+.row{display:flex;gap:12px;flex-wrap:wrap}@media(max-width:820px){.visit .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);color:var(--mute);font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+svg{display:block;max-width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(52px,9vw,120px);line-height:.92;margin:22px 0 0}.hero h1 span{display:block;color:var(--acc)}.hero p{color:var(--mute);font-size:18px;max-width:32em;margin:20px 0 28px}
+.hero .stats{margin-top:30px}.hero .art{max-width:440px;width:100%;margin:0 auto}@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .art{max-width:300px;order:-1}}
+#menu{background:var(--ink);color:#fff}#menu .mute{color:#b8bcc9}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:28px}
+.tk{position:relative;background:#fff;color:var(--ink);border-radius:18px;padding:22px 22px 20px;display:grid;gap:8px}
+.tk::before,.tk::after{content:"";position:absolute;top:58%;width:24px;height:24px;border-radius:50%;background:var(--ink)}.tk::before{left:-12px}.tk::after{right:-12px}
+.tk h3{font-size:22px}.tk .p{font-family:var(--hf);font-size:44px;color:var(--acc);line-height:1}.tk small{color:var(--mute);border-top:2px dashed var(--line);padding-top:12px;margin-top:6px}
+#menu .note{color:#b8bcc9}.hours .hw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}@media(max-width:820px){.hours .hw{grid-template-columns:minmax(0,1fr)}}
+.visit{background:var(--bg2)}.callbar{display:none}
+@media(max-width:700px){.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:6;box-shadow:0 12px 30px rgba(0,0,0,.3)}body{padding-bottom:80px}}.slab{background:var(--ink);color:#fff;padding-top:0}.slab .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.tile{background:#1d1f27;border-radius:22px;padding:clamp(22px,3vw,34px)}.tile h2{font-size:clamp(30px,4vw,44px)}.slab .bigtoday{color:#8aa6ff;font-size:28px}
+.slab .days{grid-template-columns:repeat(2,minmax(0,1fr))}.slab .day{background:#262935;display:grid;gap:2px}.slab .day span:last-child{color:#b8bcc9}
+.slab p{color:#b8bcc9}.slab .perks li::before{background:#8aa6ff}.slab .btn{border-color:#fff;color:#fff}.slab .btn.fill{background:var(--acc);border-color:var(--acc)}
+footer{background:var(--ink);border-color:#262935;color:#b8bcc9}footer a{color:#fff}@media(max-width:820px){.slab .wrap{grid-template-columns:minmax(0,1fr)}}</style></head><body><nav><div class="wrap"><a class="logo" href="#top">Barber Pro</a><div class="links"><a href="#menu">Services</a><a href="#hours">Hours</a><a href="#visit">Visit</a></div><a class="btn fill" href="tel:+35318389097">Call us</a></div></nav><header class="band hero" id="top"><div class="wrap"><div><span class="status"><span class="dot" id="dot"></span><span class="js-now">Quick service, fair prices</span></span><h1>Great cuts.<span>Every time.</span></h1><p>Fast, friendly barbers on Cabra Road with consistently sharp results and very reasonable prices.</p><div class="cta"><a class="btn fill" href="tel:+35318389097">Call the shop</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Barber+Pro+107B+Cabra+Rd+Cabra+East+Dublin+7+D07+AF40">Get directions</a></div><div class="stats"><div><strong>4.8★</strong>on Google</div><div><strong>131</strong>Google reviews</div><div><strong>6 days</strong>Monday to Saturday</div></div></div><div class="art" aria-hidden="true"><svg viewBox="0 0 400 400"><circle cx="200" cy="200" r="190" fill="var(--acc)"/>
+<g transform="rotate(-20 200 210)"><rect x="140" y="110" width="120" height="230" rx="48" fill="#fff"/><rect x="140" y="110" width="40" height="230" rx="20" fill="#000" opacity=".08"/>
+<rect x="150" y="80" width="100" height="40" rx="8" fill="#cfd5dc"/><path d="M158 82v-22M174 82v-22M190 82v-22M206 82v-22M222 82v-22M238 82v-22" stroke="#cfd5dc" stroke-width="7"/>
+<rect x="186" y="200" width="28" height="60" rx="12" fill="var(--ink)"/><circle cx="200" cy="300" r="10" fill="var(--acc)"/></g></svg></div></div></header><section class="band" id="menu"><div class="wrap"><h2>Cuts &amp; prices</h2><p class="mute">In and out looking sharp.</p><div class="grid"><div class="tk"><h3>Haircut<span class="tag">Popular</span></h3><span class="p">€16</span><small>Any style, scissors or clippers</small></div><div class="tk"><h3>Skin fade</h3><span class="p">€18</span><small>Clean blend from zero</small></div><div class="tk"><h3>Cut + beard<span class="tag">Popular</span></h3><span class="p">€22</span><small>Full cut plus beard</small></div><div class="tk"><h3>Beard trim</h3><span class="p">€10</span><small>Shape and tidy</small></div><div class="tk"><h3>Kids cut</h3><span class="p">€13</span><small>Under 12s</small></div><div class="tk"><h3>Senior cut</h3><span class="p">€13</span><small>Over 65s</small></div></div><p class="note">Sample prices for this demo. The shop sets the final price list.</p></div></section><section class="band slab" id="hours"><div class="wrap"><div class="tile"><h2>Hours</h2><div class="bigtoday js-today"></div><div class="days" id="days"></div></div><div class="tile" id="visit"><h2>Visit</h2><p>107B Cabra Rd, Cabra East, Dublin 7, D07 AF40<br>Phone 01 838 9097</p><ul class="perks"><li>Quick service</li><li>Very reasonable prices</li><li>Wheelchair accessible, with accessible parking</li><li>Great with kids</li></ul><div style="margin-top:22px"><div class="cta"><a class="btn fill" href="https://www.google.com/maps/search/?api=1&amp;query=Barber+Pro+107B+Cabra+Rd+Cabra+East+Dublin+7+D07+AF40">Open in Google Maps</a></div></div></div></div></section><a class="btn fill callbar" href="tel:+35318389097">Call Barber Pro now</a><footer><div class="wrap"><span>© Barber Pro, Cabra, Dublin 7</span><span>Demo site by Shopfront Dublin · <a href="mailto:shopfrontdublin@gmail.com">shopfrontdublin@gmail.com</a></span></div></footer><script>{
+const hrs=[null, [9, 18], [9, 18], [9, 18.5], [9, 19], [9, 19], [9, 18]];const N=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],S=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const f=h=>{const H=Math.floor(h),m=Math.round((h%1)*60);return ((H+11)%12+1)+(m?':'+String(m).padStart(2,'0'):'')+(H>=12?'pm':'am')};
+const now=new Date(),d=now.getDay(),t=now.getHours()+now.getMinutes()/60;
+const box=document.getElementById('days'),sh=box&&box.classList.contains('strip');
+if(box)box.innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="day${i===d?' today':''}"><span>${sh?S[i]:N[i]}${i===d&&!sh?' (today)':''}</span><span>${hrs[i]?f(hrs[i][0])+' – '+f(hrs[i][1]):'Closed'}</span></div>`).join('');
+const h=hrs[d],open=h&&t>=h[0]&&t<h[1];let nx='';for(let k=1;k<8;k++){const j=(d+k)%7;if(hrs[j]){nx=(k===1?'tomorrow':N[j])+' at '+f(hrs[j][0]);break}}
+const txt=open?'Open now till '+f(h[1]):(h&&t<h[0]?'Opens today at '+f(h[0]):'Opens '+nx);
+document.querySelectorAll('.js-today').forEach(e=>e.textContent=txt);
+if(open){const dt=document.getElementById('dot');if(dt)dt.classList.add('on');document.querySelectorAll('.js-now').forEach(e=>e.textContent=txt)}
+}</script></body></html>
